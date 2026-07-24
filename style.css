@@ -1,0 +1,66 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+:root {
+    --primary-color: #ff3e6c;
+    --secondary-color: #f7f7f7;
+    --accent-color: #ffffff;
+    --text-color: #333;
+    --font-family-heading: 'Fraunces', serif;
+    --font-family-body: 'Inter', sans-serif;
+    --transition: 0.25s ease;
+    --max-width: 1200px;
+}
+body {
+    font-family: var(--font-family-body);
+    line-height: 1.75;
+    color: var(--text-color);
+    background-color: var(--secondary-color);
+}
+header {
+    background-color: var(--accent-color);
+    padding: 2rem 1.5rem;
+}
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+nav ul {
+    list-style: none;
+}
+nav ul li {
+    display: inline-block;
+    margin: 0 1rem;
+}
+.hero {
+    text-align: center;
+    padding: 4rem 1.5rem;
+    background: linear-gradient(120deg, rgba(255, 62, 108, 0.8), rgba(255, 255, 255, 0.8));
+    color: var(--accent-color);
+}
+.main-content {
+    max-width: var(--max-width);
+    margin: auto;
+    padding: 2rem 1.5rem;
+}
+section {
+    margin-bottom: 4rem;
+}
+.card {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+    transition: var(--transition);
+}
+.card:hover {
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+footer {
+    text-align: center;
+    padding: 2rem 1.5rem;
+    background-color: var(--primary-color);
+    color: var(--accent-color);
+}
